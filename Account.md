@@ -64,7 +64,7 @@
 ![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_updateAccountLimit.png)
 
 ## 3 - Diagrama de Classe
-![Class](https://github.com/ivanfigueiredo/blob/assets/assets/class/)
+![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_updateAccountLimit.jpg)
 
 ## 4 - Request Body
 <table>
@@ -123,7 +123,7 @@
 ![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_getAccount.png)
 
 ## 3 - Diagrama de Classe
-![Class](https://github.com/ivanfigueiredo/blob/assets/assets/class/)
+![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_getAccount.jpg)
 
 ## 4 - Request Body
 <table>
