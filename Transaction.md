@@ -4,6 +4,6 @@
 
 # Post -> Transfer
 
-# GET -> Export transactions to CSV
+# GET -> Export transactions CSV
 
 # GET -> Get Transactions
