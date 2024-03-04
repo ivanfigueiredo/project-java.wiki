@@ -6,7 +6,7 @@
 
 ## 3. Diagrama de Classes
 
-## 4. Request
+## 4. Request Body
 
 ## 5. Response
 
@@ -20,7 +20,7 @@
 
 ## 3. Diagrama de Classes
 
-## 4. Request
+## 4. Request Body
 
 ## 5. Response
 
@@ -34,6 +34,6 @@
 
 ## 3. Diagrama de Classes
 
-## 4. Request
+## 4. Request Body
 
 ## 5. Response
