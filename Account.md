@@ -1,10 +1,10 @@
 # Post -> Create Account
 
 ## 1 - Diagrama de sequência
-![Sequence](https://github.com/ivanfigueiredo/blob/assets/assets/sequence/sequence_createAccount.png)
+![Sequence](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/sequence/sequence_createAccount.png)
 
 ## 2 - Diagram de componentes
-![Component](https://github.com/ivanfigueiredo/blob/assets/assets/component/component_createAccount.png)
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_createAccount.png)
 
 ## 3 - Diagrama de Classes
 ![Class](https://github.com/ivanfigueiredo/blob/assets/assets/class/)
@@ -58,10 +58,10 @@
 # Patch -> Update Account Limit
 
 ## 1 - Diagrama de sequência
-![Sequence](https://github.com/ivanfigueiredo/blob/assets/assets/sequence/sequence_updateAccountLimit.png)
+![Sequence](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/sequence/sequence_updateAccountLimit.png)
 
 ## 2 - Diagram de componentes
-![Component](https://github.com/ivanfigueiredo/blob/assets/assets/component/component_updateAccount.png)
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_updateAccount.png)
 
 ## 3 - Diagrama de Classe
 ![Class](https://github.com/ivanfigueiredo/blob/assets/assets/class/)
@@ -117,10 +117,10 @@
 # GET -> Account Detail
 
 ## 1 - Diagrama de sequência
-![Sequence](https://github.com/ivanfigueiredo/blob/assets/assets/sequence/sequence_getAccount.png)
+![Sequence](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/sequence/sequence_getAccount.png)
 
 ## 2 - Diagram de componentes
-![Component](https://github.com/ivanfigueiredo/blob/assets/assets/component/component_getAccount.png)
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_getAccount.png)
 
 ## 3 - Diagrama de Classe
 ![Class](https://github.com/ivanfigueiredo/blob/assets/assets/class/)
