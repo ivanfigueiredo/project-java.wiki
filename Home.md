@@ -1,10 +1,10 @@
 # Visão do ecosistema
 
-## Diagrama de Container
+## 1 - Diagrama de Container
 
 ![Diagram](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/container/container.png)
 
-## Camadas da aplicação
+## 2 - Camadas da aplicação
 
-### Direção dos relacionamentos
+### 2.1 - Direção dos relacionamentos
 ![Camdadas](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/layers_component.png)
