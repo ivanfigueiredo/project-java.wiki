@@ -7,7 +7,7 @@
 ![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_createAccount.png)
 
 ## 3 - Diagrama de Classes
-![Class](https://github.com/ivanfigueiredo/blob/assets/assets/class/)
+![Class](https://github.com/ivanfigueiredo/blob/assets/assets/class/class_createAccount.png)
 
 ## 4 - Request Body
 <table>
