@@ -61,7 +61,7 @@
 ![Sequence](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/sequence/sequence_updateAccountLimit.png)
 
 ## 2 - Diagram de componentes
-![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_updateAccount.png)
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_updateAccountLimit.png)
 
 ## 3 - Diagrama de Classe
 ![Class](https://github.com/ivanfigueiredo/blob/assets/assets/class/)
