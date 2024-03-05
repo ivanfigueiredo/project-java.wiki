@@ -107,6 +107,7 @@ No Content
 # GET -> Export transactions CSV
 
 ## 1. Diagrama de sequência
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/sequence/sequence_exportTransactionToCSV.png)
 
 ## 2. Diagrama de componentes
 
@@ -133,6 +134,7 @@ No Content
 # GET -> Get Transactions List
 
 ## 1. Diagrama de sequência
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/sequence/sequence_getTransactionList.png)
 
 ## 2. Diagrama de componentes
 
