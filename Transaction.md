@@ -3,6 +3,7 @@
 ## 1. Diagrama de sequência
 
 ## 2. Diagrama de componentes
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_transactionDeposit.png)
 
 ## 3. Diagrama de Classes
 ![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_transactionDeposit.jpg)
@@ -17,6 +18,7 @@
 ## 1. Diagrama de sequência
 
 ## 2. Diagrama de componentes
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_transactionWithdraw.png)
 
 ## 3. Diagrama de Classes
 ![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_transactionWithdraw.jpg)
@@ -31,6 +33,7 @@
 ## 1. Diagrama de sequência
 
 ## 2. Diagrama de componentes
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_transactionTransfer.png)
 
 ## 3. Diagrama de Classes
 ![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_transactionTransfer.jpg)
