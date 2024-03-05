@@ -191,11 +191,11 @@ No Content
             <td>String</td>
         </tr>
         <tr>
-            <td>createdAt</td>
+            <td>[].createdAt</td>
             <td>String</td>
         </tr>
         <tr>
-            <td>accountIdTarget</td>
+            <td>[].accountIdTarget</td>
             <td>String | null</td>
         </tr>
     </tbody>
