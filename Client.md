@@ -5,6 +5,7 @@
 ## 2. Diagrama de componentes
 
 ## 3. Diagrama de Classes
+![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_createClient.jpg)
 
 ## 4. Request Body
 
@@ -19,6 +20,7 @@
 ## 2. Diagrama de componentes
 
 ## 3. Diagrama de Classes
+![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_getClient.jpg)
 
 ## 4. Request Body
 
@@ -33,6 +35,7 @@
 ## 2. Diagrama de componentes
 
 ## 3. Diagrama de Classes
+![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_getAccountList.jpg)
 
 ## 4. Request Body
 
