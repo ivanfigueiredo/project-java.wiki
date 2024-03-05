@@ -110,6 +110,7 @@ No Content
 ![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/sequence/sequence_exportTransactionToCSV.png)
 
 ## 2. Diagrama de componentes
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_exportTransactionToCSV.png)
 
 ## 3. Diagrama de Classes
 ![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_exportTransactionToCSV.jpg)
@@ -137,6 +138,7 @@ No Content
 ![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/sequence/sequence_getTransactionList.png)
 
 ## 2. Diagrama de componentes
+![Component](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/component/component_getTransactionList.png)
 
 ## 3. Diagrama de Classes
 ![Class](https://github.com/ivanfigueiredo/project-java/blob/assets/assets/class/class_getTransactionList.jpg)
